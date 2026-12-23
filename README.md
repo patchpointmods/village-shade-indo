@@ -55,7 +55,7 @@ Screenshot:
 - Nama tempat deskriptif diterjemahkan, misalnya Perpustakaan, Klinik Kusunoki, dan Toko Serba Ada Tagami.
 - Teks gambar: title screen, label tombol, kategori item, label peta, dan puisi pembuka.
 - Di emulator teks gambar dipasang lewat patcher arsip di dalam zip; di Switch CFW bagian itu opsional dan DWYOR, panduannya ada di dalam zip.
-- Cheat opsional terpisah di halaman rilis: ⏰ waktu berhenti, ⚡ stamina penuh, ❤️ HP penuh, 🎒 item tidak berkurang, 🔢 item jadi 1/99, 💰 uang 1 juta, 🏷️ ambil item jadi harga jual 1000, 🛑 matikan cheat.
+- Cheat opsional terpisah di halaman rilis: (-) waktu berhenti, (-) stamina penuh, (-) HP penuh, (-) item tidak berkurang, (-) item jadi 1/99, (-) uang 1 juta, (-) ambil item jadi harga jual 1000, (-) matikan cheat.
 
 ## Download yang mana?
 
