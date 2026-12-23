@@ -100,7 +100,6 @@ VillageCheat-v1.0-Emulator.zip
 
 ## Note
 
-- Belum playtest sampai tamat, jadi kalau nemu teks yang masih Inggris atau bahasanya kaku, screenshot aja dan kirim ke kami.
 - Beberapa teks kecil masih sisa, misalnya teks legal, kalender, flyer hewan, dan sebagian poster di dunia game.
 - Mod gratis, yang beli berarti ketipu.
 
