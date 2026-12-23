@@ -97,6 +97,14 @@ VillageCheat-v1.0-Emulator.zip
 
 </details>
 
+## Dua jalur, bedanya apa?
+
+- Konsol Switch CFW: pasangnya simpel, copy folder lalu main. Dialog, menu, tutorial, dan profil langsung Indonesia.
+- Di konsol cara simpel itu, teks gambar kayak title screen Mulai/Pengaturan dan label peta tetap Inggris.
+- Mau teks gambarnya ikut Indonesia juga bisa, tapi agak ribet: dump arsip dari copy game sendiri, jalanin patcher di PC, copy balik ke SD card, butuh ruang sekitar 1,85 GB. Opsional dan DWYOR, panduannya ada di dalam zip.
+- Emulator: jalanin patcher arsip sekali dari dump copy game sendiri, sesudah itu title screen, label tombol, dan label peta ikut Indonesia.
+- Isi terjemahan dialog dan menunya sama di dua jalur, bedanya cuma teks gambar dan cara pasangnya.
+
 ## Note
 
 - Beberapa teks kecil masih sisa, misalnya teks legal, kalender, flyer hewan, dan sebagian poster di dunia game.
