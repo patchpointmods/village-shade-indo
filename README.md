@@ -54,7 +54,7 @@ Screenshot:
 - Profil karakter, item, quest, surat, buku, dan tips.
 - Nama tempat deskriptif diterjemahkan, misalnya Perpustakaan, Klinik Kusunoki, dan Toko Serba Ada Tagami.
 - Teks gambar: title screen, label tombol, kategori item, label peta, dan puisi pembuka.
-- Di emulator teks gambar dipasang lewat patcher arsip di dalam zip; di Switch CFW bagian itu opsional dan DWYOR, panduannya ada di dalam zip.
+- Di emulator teks gambar dipasang lewat patcher arsip di dalam zip; di Switch CFW teks gambar kayak title screen dan label peta tetap Inggris.
 - Cheat opsional terpisah di halaman rilis: (-) waktu berhenti, (-) stamina penuh, (-) HP penuh, (-) item tidak berkurang, (-) item jadi 1/99, (-) uang 1 juta, (-) ambil item jadi harga jual 1000, (-) matikan cheat.
 
 ## Download yang mana?
@@ -90,7 +90,7 @@ VillageCheat-v1.0-Emulator.zip
 <details>
 <summary><strong>MD5</strong></summary>
 
-- `VillageIndo-v1.0-Switch.zip`: `404c64cee4cafdfa32a393bd9178ff34`
+- `VillageIndo-v1.0-Switch.zip`: `7587d3e6f0d09a53336a964e0e56dda5`
 - `VillageIndo-v1.0-Emulator.zip`: `745ed746450bcecf7d132cdaf259456f`
 - `VillageCheat-v1.0-Switch.zip`: `d87bbbd7830686b3c2945d802dcb6454`
 - `VillageCheat-v1.0-Emulator.zip`: `b39903568fdcb5f2fe4447efcc0952b3`
@@ -99,10 +99,8 @@ VillageCheat-v1.0-Emulator.zip
 
 ## Dua jalur, bedanya apa?
 
-- Konsol Switch CFW: pasangnya simpel, copy folder lalu main. Dialog, menu, tutorial, dan profil langsung Indonesia.
-- Di konsol cara simpel itu, teks gambar kayak title screen Mulai/Pengaturan dan label peta tetap Inggris.
-- Mau teks gambarnya ikut Indonesia juga bisa, tapi agak ribet: dump arsip dari copy game sendiri, jalanin patcher di PC, copy balik ke SD card, butuh ruang sekitar 1,85 GB. Opsional dan DWYOR, panduannya ada di dalam zip.
-- Emulator: jalanin patcher arsip sekali dari dump copy game sendiri, sesudah itu title screen, label tombol, dan label peta ikut Indonesia.
+- Konsol Switch CFW: pasangnya simpel, copy folder lalu main. Dialog, menu, tutorial, dan profil langsung Indonesia. Teks gambar kayak title screen dan label peta tetap Inggris.
+- Emulator: jalanin patcher arsip sekali di PC dari dump copy game sendiri, sesudah itu title screen, label tombol, dan label peta ikut Indonesia.
 - Isi terjemahan dialog dan menunya sama di dua jalur, bedanya cuma teks gambar dan cara pasangnya.
 
 ## Note
