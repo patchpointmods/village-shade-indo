@@ -23,10 +23,22 @@
 Screenshot:
 
 <p align="center">
-<img src="https://patchpoint.pages.dev/assets/village-shot-1.webp" width="24%" alt="Dialog awal — pilihan Iya/Nggak">
-<img src="https://patchpoint.pages.dev/assets/village-shot-2.webp" width="24%" alt="Rin menyambut di Desa Kagatsu">
-<img src="https://patchpoint.pages.dev/assets/village-shot-4.webp" width="24%" alt="Profil karakter Rin">
-<img src="https://patchpoint.pages.dev/assets/village-shot-7.webp" width="24%" alt="Peta label Indonesia (hasil jalur patcher arsip)">
+<img src="https://patchpoint.pages.dev/assets/village-shot-1.webp" width="49%" alt="Dialog awal — pilihan Iya/Nggak">
+<img src="https://patchpoint.pages.dev/assets/village-shot-2.webp" width="49%" alt="Rin menyambut di Desa Kagatsu">
+</p>
+
+<p align="center">
+<img src="https://patchpoint.pages.dev/assets/village-shot-3.webp" width="49%" alt="Dialog Komako">
+<img src="https://patchpoint.pages.dev/assets/village-shot-4.webp" width="49%" alt="Profil karakter Rin">
+</p>
+
+<p align="center">
+<img src="https://patchpoint.pages.dev/assets/village-shot-5.webp" width="49%" alt="Dialog Rin — pilihan Iya/Nggak">
+<img src="https://patchpoint.pages.dev/assets/village-shot-6.webp" width="49%" alt="Tutorial menghilangkan tunggul">
+</p>
+
+<p align="center">
+<img src="https://patchpoint.pages.dev/assets/village-shot-7.webp" width="49%" alt="Peta label Indonesia (hasil jalur patcher arsip)">
 </p>
 
 > [!IMPORTANT]
