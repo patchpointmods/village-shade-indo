@@ -45,7 +45,6 @@ Screenshot:
 > **Yang perlu disiapkan**
 >
 > - 📌 **Wajib Village in the Shade update 1.3.3. Versi lain nggak didukung.**
-> - 🌐 Bahasa sistem English sebelum bikin save baru, bahasa terkunci per save file.
 > - 💾 Backup save dulu sebelum pasang.
 > - 🎮 Isinya file mod saja, siapkan copy game sendiri ya.
 
