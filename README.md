@@ -117,7 +117,7 @@ Mod-nya gratis. Kalau kebantu, traktir kopi aja sebagai bentuk dukungan agar sem
 
 - Mod gratis, yang beli berarti ketipu.
 - Pakai copy game sendiri, kami nggak nyediain ROM.
-- Boleh modif, asal cantumkan credit Patchpoint.
+- Boleh modif, asal kasih credit Patchpoint.
 - Ini fan-made, tidak terafiliasi dengan pembuat atau penerbit gamenya.
 
 </details>
